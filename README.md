@@ -28,10 +28,10 @@
 
 ## Public repositories
 
-| Area | Direct links |
-| --- | --- |
-| Business software | [Restaurant-Software](https://github.com/alihassanfullstackdev-code/Restaurant-Software) · [School-ERP](https://github.com/alihassanfullstackdev-code/School-ERP) · [Gold-Silver-Jewellers](https://github.com/alihassanfullstackdev-code/Gold-Silver-Jewellers) |
-| Interiors & design | [AR-Interiors](https://github.com/alihassanfullstackdev-code/AR-Interiors) · [AR_Interiors](https://github.com/alihassanfullstackdev-code/AR_Interiors) · [Citrus_Wood_Website](https://github.com/alihassanfullstackdev-code/Citrus_Wood_Website) |
-| Websites | [AutoDrive-Hub](https://github.com/alihassanfullstackdev-code/AutoDrive-Hub) · [Home-Inspection-Website](https://github.com/alihassanfullstackdev-code/Home-Inspection-Website) · [Lux-Dine](https://github.com/alihassanfullstackdev-code/Lux-Dine) |
-| Agency & retail | [Tracks-Comunications](https://github.com/alihassanfullstackdev-code/Tracks-Comunications) · [Ruhaab_Collections](https://github.com/alihassanfullstackdev-code/Ruhaab_Collections) |
-| Portfolio & profile | [Portfolio-Website](https://github.com/alihassanfullstackdev-code/Portfolio-Website) · [alihassanfullstackdev-code](https://github.com/alihassanfullstackdev-code/alihassanfullstackdev-code) |
+| Area | Explore the code |
+| :--- | :--- |
+| Restaurant & education | [RestoPos Engine](https://github.com/alihassanfullstackdev-code/Restaurant-Software) · [School ERP](https://github.com/alihassanfullstackdev-code/School-ERP) |
+| Commerce | [SG&J Jewellers](https://github.com/alihassanfullstackdev-code/Gold-Silver-Jewellers) · [Citrus Wood](https://github.com/alihassanfullstackdev-code/Citrus_Wood_Website) · [Rohaab Collections](https://github.com/alihassanfullstackdev-code/Ruhaab_Collections) |
+| Interior design | [AR Interior · Design portfolio](https://github.com/alihassanfullstackdev-code/AR-Interiors) &nbsp; / &nbsp; [AR Interior · Video showroom](https://github.com/alihassanfullstackdev-code/AR_Interiors) |
+| Service websites | [Empire Link Limo](https://github.com/alihassanfullstackdev-code/AutoDrive-Hub) · [SafeHome Inspections](https://github.com/alihassanfullstackdev-code/Home-Inspection-Website) · [Lux Dine](https://github.com/alihassanfullstackdev-code/Lux-Dine) |
+| Agency & portfolio | [Tracks Communications](https://github.com/alihassanfullstackdev-code/Tracks-Comunications) · [Developer portfolio](https://github.com/alihassanfullstackdev-code/Portfolio-Website) · [GitHub profile](https://github.com/alihassanfullstackdev-code/alihassanfullstackdev-code) |
