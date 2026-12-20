@@ -2,36 +2,29 @@
 
 <p align="center"><strong>Full-Stack Developer &amp; AI Agent Engineer</strong></p>
 
-I build AI agents that answer questions from documents and live business data. I also develop ERP, point-of-sale, and e-commerce systems with Laravel, React, and Vue.js.
+<p align="center">
+  I build RAG pipelines and multi-agent systems for document search and analysis.<br>
+  I also build online stores and point-of-sale systems that track inventory in real time.
+</p>
+
+<p align="center">
+  <a href="https://alihassan96.vercel.app/">Portfolio</a> &nbsp;·&nbsp;
+  <a href="https://alihassan96.vercel.app/ai">AI demos</a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/ali-hassan-fullstack/">LinkedIn</a>
+</p>
 
 ## Skills
 
-<p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="42" height="42" alt="Python" title="Python">
-  &nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" width="42" height="42" alt="PHP" title="PHP">
-  &nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" width="42" height="42" alt="TypeScript" title="TypeScript">
-  &nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="42" height="42" alt="JavaScript" title="JavaScript">
-  &nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" width="42" height="42" alt="HTML5" title="HTML5">
-  &nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" width="42" height="42" alt="CSS3" title="CSS3">
-</p>
-
-- **Languages** — Python, PHP, TypeScript, JavaScript, HTML5, CSS3
-- **AI & retrieval** — LangGraph, LangChain, RAG, ChromaDB, multi-agent systems
-- **Backend** — Laravel, FastAPI, MySQL, REST APIs, WebSockets
-- **Frontend & 3D** — React, Vue.js, Tailwind CSS, Three.js, GSAP
-
-## Projects
-
-FilingLens · Enterprise Knowledge Hub · AR Interior AI Assistant · MapLeads
-
-AR Interior ERP · RestoPos Engine · School ERP · SG&J Jewellers · Black Ride Limo
-
-Tracks Communications · Rohaab Collections · Lux Dine · SafeHome Inspections · EmpireLink Limousine
+| Focus | Technologies |
+| :--- | :--- |
+| **AI&nbsp;&&nbsp;retrieval** | <img src="https://cdn.simpleicons.org/langchain/179789" width="23" height="23" align="absmiddle" alt="LangChain">&nbsp;LangChain &nbsp; <img src="https://cdn.simpleicons.org/langgraph/3384B8" width="23" height="23" align="absmiddle" alt="LangGraph">&nbsp;LangGraph &nbsp; <img src="https://github.com/chroma-core.png?size=64" width="23" height="23" align="absmiddle" alt="ChromaDB">&nbsp;ChromaDB &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pytorch/pytorch-original.svg" width="23" height="23" align="absmiddle" alt="PyTorch">&nbsp;PyTorch &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/keras/keras-original.svg" width="23" height="23" align="absmiddle" alt="Keras">&nbsp;Keras &nbsp; <img src="https://svgl.app/library/groq.svg" width="23" height="23" align="absmiddle" alt="Groq">&nbsp;Groq |
+| **Backend** | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/laravel/laravel-original.svg" width="23" height="23" align="absmiddle" alt="Laravel">&nbsp;Laravel (Eloquent, Reverb) &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg" width="23" height="23" align="absmiddle" alt="FastAPI">&nbsp;FastAPI &nbsp; <img src="https://cdn.simpleicons.org/express/64748B" width="23" height="23" align="absmiddle" alt="Express">&nbsp;Express &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/filamentphp/filamentphp-original.svg" width="23" height="23" align="absmiddle" alt="Filament">&nbsp;Filament |
+| **Databases** | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" width="23" height="23" align="absmiddle" alt="MySQL">&nbsp;MySQL &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" width="23" height="23" align="absmiddle" alt="PostgreSQL">&nbsp;PostgreSQL &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sqlite/sqlite-original.svg" width="23" height="23" align="absmiddle" alt="SQLite">&nbsp;SQLite |
+| **Frontend** | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="23" height="23" align="absmiddle" alt="React">&nbsp;React &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vuejs/vuejs-original.svg" width="23" height="23" align="absmiddle" alt="Vue.js">&nbsp;Vue.js &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg" width="23" height="23" align="absmiddle" alt="Next.js">&nbsp;Next.js &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/inertiajs/inertiajs-original.svg" width="23" height="23" align="absmiddle" alt="Inertia.js">&nbsp;Inertia.js &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" width="23" height="23" align="absmiddle" alt="Tailwind CSS">&nbsp;Tailwind&nbsp;CSS &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vite/vite-original.svg" width="23" height="23" align="absmiddle" alt="Vite">&nbsp;Vite |
+| **3D&nbsp;&&nbsp;motion** | <img src="https://cdn.simpleicons.org/threedotjs/64748B" width="23" height="23" align="absmiddle" alt="Three.js">&nbsp;Three.js &nbsp; <img src="https://cdn.jsdelivr.net/gh/Tresjs/tres@main/apps/docs/public/favicon.svg" width="23" height="23" align="absmiddle" alt="TresJS">&nbsp;TresJS &nbsp; <img src="https://cdn.simpleicons.org/gsap/62BB12" width="23" height="23" align="absmiddle" alt="GSAP">&nbsp;GSAP &nbsp; <img src="https://cdn.simpleicons.org/animedotjs/EA5671" width="23" height="23" align="absmiddle" alt="Anime.js">&nbsp;Anime.js |
+| **Automation** | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/playwright/playwright-original.svg" width="23" height="23" align="absmiddle" alt="Playwright">&nbsp;Playwright &nbsp; <img src="https://svgl.app/library/whatsapp-icon.svg" width="23" height="23" align="absmiddle" alt="WhatsApp">&nbsp;WhatsApp (Green API) &nbsp; <img src="https://api.iconify.design/lucide/audio-lines.svg?color=%23369eac" width="23" height="23" align="absmiddle" alt="faster-whisper">&nbsp;faster-whisper &nbsp; <img src="https://api.iconify.design/lucide/speech.svg?color=%238267db" width="23" height="23" align="absmiddle" alt="edge-tts">&nbsp;edge-tts |
+| **Languages** | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="23" height="23" align="absmiddle" alt="Python">&nbsp;Python &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" width="23" height="23" align="absmiddle" alt="PHP">&nbsp;PHP &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" width="23" height="23" align="absmiddle" alt="TypeScript">&nbsp;TypeScript &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="23" height="23" align="absmiddle" alt="JavaScript">&nbsp;JavaScript &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" width="23" height="23" align="absmiddle" alt="HTML5">&nbsp;HTML5 &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" width="23" height="23" align="absmiddle" alt="CSS3">&nbsp;CSS3 |
+| **Tools&nbsp;&&nbsp;delivery** | <img src="https://cdn.simpleicons.org/github/64748B" width="23" height="23" align="absmiddle" alt="GitHub">&nbsp;GitHub &nbsp; <img src="https://cdn.simpleicons.org/vercel/64748B" width="23" height="23" align="absmiddle" alt="Vercel">&nbsp;Vercel &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nginx/nginx-original.svg" width="23" height="23" align="absmiddle" alt="NGINX">&nbsp;NGINX &nbsp; <img src="https://svgl.app/library/stripe.svg" width="23" height="23" align="absmiddle" alt="Stripe">&nbsp;Stripe |
 
 ## Public repositories
 
